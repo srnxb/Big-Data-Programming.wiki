@@ -17,7 +17,8 @@ The commands that I have used are:
 
 --> hadoop fs -cat file1| tail -5 - to display last five lines of file
 
+
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot.PNG)
 
-To visualise the data in hue we have to open hue in cloudera browser 
+To visualize the data in hue we have to open hue in cloudera browser 
 
