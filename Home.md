@@ -25,7 +25,7 @@ To visualize the data in hue we have to open hue in cloudera browser
 
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot3.PNG)
 
-The all three files are appended using
+The all three files are appended and I have displayed last five lines 
 
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot2.PNG)
 
