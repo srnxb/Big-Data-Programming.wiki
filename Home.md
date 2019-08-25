@@ -23,11 +23,11 @@ The commands that I have used are:
 
 To visualize the data in hue we have to open hue in cloudera browser 
 
-https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot3.PNG
+![](https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot3.PNG)
 
 The all three files are appended using
 
-https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot2.PNG
+![](https://github.com/srnxb/Big-Data-Programming/blob/master/Icp1screenshot2.PNG)
 
 
 
