@@ -83,5 +83,6 @@ System.exit(job.waitForCompletion(true) ? 0 : 1);
 }
 
 **Input**
+![](https://github.com/srnxb/Big-Data-Programming/blob/master/inputICP2.PNG)
 
 
