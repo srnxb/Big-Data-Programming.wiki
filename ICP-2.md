@@ -9,13 +9,21 @@
 
 **Approach**:
 1.Create new java project in eclipse IDE.
+
 2.Add the external jars from the file system related to Hadoop by clicking usr>lib>hadoop.
+
 3.Add all the external jars from the client by clicking Hadoop>client.
+
 4.Create a new class by right clicking the project.
+
 5.Write the code 
+
 6.Export the wordcount.jar file
+
 7.Create an input text file with some data in the cloudera terminal.
+
 8.Copy the code from local system to HDFS
+
 9.Create an output file and run the code.
 
 **Code**:
@@ -84,5 +92,10 @@ System.exit(job.waitForCompletion(true) ? 0 : 1);
 
 **Input**
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/inputICP2.PNG)
+
+**Output1**
+![](https://github.com/srnxb/Big-Data-Programming/blob/master/icp2screen3.PNG)
+
+**Output2**
 
 
