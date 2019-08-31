@@ -1,13 +1,19 @@
 **Task:**
+
 1.To count the number of words in a text file with some data using map reduce algorithm.
+
 2.To count the number of words starting with a letter "a".
 
  **Pre-requisites:**
+
 1.Cloudera 
+
 2.virtual Box
+
 3.Eclipse IDE
 
 **Approach**:
+
 1.Create new java project in eclipse IDE.
 
 2.Add the external jars from the file system related to Hadoop by clicking usr>lib>hadoop.
@@ -27,6 +33,7 @@
 9.Create an output file and run the code.
 
 **Code**:
+
 import java.io.IOException;
 import java.util.StringTokenizer;
 import org.apache.hadoop.conf.Configuration;
@@ -91,11 +98,16 @@ System.exit(job.waitForCompletion(true) ? 0 : 1);
 }
 
 **Input**
+
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/inputICP2.PNG)
 
 **Output1**
+
 ![](https://github.com/srnxb/Big-Data-Programming/blob/master/icp2screen3.PNG)
 
 **Output2**
+
+
+
 
 
