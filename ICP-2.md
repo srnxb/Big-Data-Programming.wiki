@@ -107,6 +107,16 @@ System.exit(job.waitForCompletion(true) ? 0 : 1);
 
 **Output2**
 
+![](https://github.com/srnxb/Big-Data-Programming/blob/master/outputICP2.PNG)
+
+**Limitations**
+
+Doing execution in the cloudera terminal using eclipse IDE is giving errors.
+ 
+**References**
+
+1.https://www.youtube.com/watch?v=kF-63_2e1Kk
+
 
 
 
